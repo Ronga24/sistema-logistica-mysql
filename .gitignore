@@ -1,0 +1,10 @@
+# Ignorar archivos compilados de Java
+*.class
+bin/
+
+# Ignorar configuraciones de VS Code
+.vscode/
+
+# Ignorar librerías externas (el usuario debe bajarlas o estar en /lib)
+*.jar
+!lib/*.jar
