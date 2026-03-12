@@ -39,7 +39,6 @@ public class Main {
         service.procesarEnvio(mipaquete);
     }
 
-    // Corregido: Agregamos la llave de cierre para que no rompa el código siguiente
     public static void mostrarpaquetes(){
     }
 
